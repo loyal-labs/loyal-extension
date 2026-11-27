@@ -3,7 +3,7 @@
 This repository is generated from `loyal-labs/loyal-yield-routing`.
 
 - Source path: `web/apps/extension`
-- Source commit: `cac19275624d03437d908fddc5eee92bd9895aac`
-- Generated at: `2026-11-19T19:48:17.473Z`
+- Source commit: `47ac6e48258544c0cac7198c0f1e5efab445d006`
+- Generated at: `2026-11-27T09:27:34.970Z`
 
 Do not edit this repository directly. Changes should land in `loyal-yield-routing/web`.
